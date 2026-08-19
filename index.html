@@ -474,6 +474,10 @@ footer{background:var(--forest);padding:1.8rem 4rem;display:flex;align-items:cen
         form.reset();
         msg.textContent = '✓ Message sent! I\'ll get back to you soon.';
         msg.className = 'cformmsg success';
+        setTimeout(function(){
+          msg.textContent = '';
+          msg.className = 'cformmsg';
+        }, 3000);
       } else {
         msg.textContent = 'Something went wrong. Please try again or email me directly.';
         msg.className = 'cformmsg error';
